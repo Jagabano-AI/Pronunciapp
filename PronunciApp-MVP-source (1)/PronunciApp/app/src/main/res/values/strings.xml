@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">PronunciApp</string>
+
+    <string name="home_title">PronunciApp</string>
+    <string name="home_subtitle">Mejora tu pronunciación en inglés</string>
+    <string name="btn_search_word">Buscar palabra</string>
+    <string name="btn_favorites">Mis palabras</string>
+    <string name="btn_progress">Progreso</string>
+    <string name="btn_practice_soon">Practicar (próximamente)</string>
+    <string name="btn_sounds_soon">Sonidos (próximamente)</string>
+    <string name="btn_phrases_soon">Frases (próximamente)</string>
+    <string name="btn_flashcards_soon">Flashcards (próximamente)</string>
+
+    <string name="search_hint">Escribe una palabra en inglés…</string>
+    <string name="search_empty">Escribe una palabra para comenzar</string>
+    <string name="search_not_found">No encontramos esa palabra todavía. El diccionario del MVP incluye un conjunto inicial de palabras comunes; iremos ampliándolo.</string>
+
+    <string name="label_meaning">Significado</string>
+    <string name="label_ipa">IPA</string>
+    <string name="label_approx">Pronunciación aproximada</string>
+    <string name="label_example">Ejemplo</string>
+    <string name="label_translation">Traducción</string>
+
+    <string name="btn_play_normal">Reproducir</string>
+    <string name="btn_play_slow">Reproducir lento</string>
+    <string name="btn_add_favorite">Agregar a Mis palabras</string>
+    <string name="btn_remove_favorite">Quitar de Mis palabras</string>
+
+    <string name="favorites_title">Mis palabras</string>
+    <string name="favorites_empty">Todavía no tienes palabras guardadas. Búscalas y presiona “Agregar a Mis palabras”.</string>
+
+    <string name="progress_title">Tu progreso</string>
+    <string name="progress_words_practiced">Palabras practicadas</string>
+    <string name="progress_total_searches">Búsquedas realizadas</string>
+    <string name="progress_streak">Racha diaria</string>
+    <string name="progress_days">días</string>
+    <string name="progress_favorites_count">Palabras guardadas</string>
+
+    <string name="tts_not_available">El motor de voz en inglés no está instalado en este teléfono. Ve a Ajustes ▸ Accesibilidad ▸ Salida de texto a voz para instalarlo (es gratuito).</string>
+</resources>
